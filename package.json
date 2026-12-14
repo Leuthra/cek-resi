@@ -1,28 +1,25 @@
 {
-  "name": "cekresi",
-  "version": "1.0.0",
-  "main": "index.js",
+  "name": "cek-resi",
+  "version": "2.0.0",
+  "description": "Track Indonesian parcel deliveries (JNE, J&T, SiCepat, POS and more) through one small API.",
   "type": "module",
-  "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [
-    "cekresi",
-    "resi",
-    "pengiriman"
-  ],
+  "license": "MIT",
   "author": "Romi Muharom",
-  "license": "ISC",
-  "description": "cekresi adalah package untuk mengecek resi pengiriman",
+  "scripts": {
+    "dev": "tsx watch src/local.ts",
+    "start": "tsx src/local.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
   "dependencies": {
-    "@hono/node-server": "^1.13.7",
-    "axios": "^1.7.9",
+    "@hono/node-server": "^1.14.0",
     "cheerio": "^1.0.0",
-    "hono": "^4.6.17"
+    "hono": "^4.7.0"
   },
   "devDependencies": {
-    "nodemon": "^2.0.7"
-  }
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": { "node": "24.x" }
 }
